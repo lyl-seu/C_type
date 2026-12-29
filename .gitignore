@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.vvp
+*.jou
+*.wdb
+.Xil/
+xsim.dir/
+local-runs/
+*.runs/
+*.cache/
+*.dcp
+*.bit
+*.zip
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

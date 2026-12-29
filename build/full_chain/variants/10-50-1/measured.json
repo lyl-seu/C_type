@@ -1,0 +1,84 @@
+{
+  "name": "10-50-1",
+  "period_ps": 10000,
+  "origin_ps": 6055000,
+  "samples": 62,
+  "training": 45,
+  "parameters": 601,
+  "verified_words": 37262,
+  "first8_starts": [
+    0,
+    36,
+    72,
+    108,
+    144,
+    180,
+    216,
+    244
+  ],
+  "first8_done": [
+    41,
+    77,
+    113,
+    149,
+    185,
+    221,
+    243,
+    271
+  ],
+  "interval": 36,
+  "latency": 41,
+  "inference": 27,
+  "overlap_cycles": 200,
+  "overlapping_pairs": 40,
+  "windows": {
+    "f1": [
+      1,
+      8
+    ],
+    "f3": [
+      10,
+      17
+    ],
+    "score_v": [
+      20,
+      27
+    ],
+    "d3": [
+      24,
+      31
+    ],
+    "d1": [
+      30,
+      37
+    ],
+    "w3": [
+      28,
+      35
+    ],
+    "w1": [
+      34,
+      41
+    ],
+    "both": [
+      37,
+      41
+    ]
+  },
+  "probe": {
+    "index": 500,
+    "example": 0,
+    "before": 40,
+    "after": 41,
+    "rails": [
+      0,
+      2,
+      1,
+      2,
+      1,
+      0,
+      2,
+      1
+    ]
+  }
+}

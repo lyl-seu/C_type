@@ -1,0 +1,84 @@
+{
+  "name": "10-3-1",
+  "period_ps": 10000,
+  "origin_ps": 415000,
+  "samples": 56,
+  "training": 41,
+  "parameters": 37,
+  "verified_words": 2072,
+  "first8_starts": [
+    0,
+    33,
+    66,
+    99,
+    132,
+    165,
+    198,
+    223
+  ],
+  "first8_done": [
+    38,
+    71,
+    104,
+    137,
+    170,
+    203,
+    222,
+    247
+  ],
+  "interval": 33,
+  "latency": 38,
+  "inference": 24,
+  "overlap_cycles": 185,
+  "overlapping_pairs": 37,
+  "windows": {
+    "f1": [
+      1,
+      8
+    ],
+    "f3": [
+      10,
+      17
+    ],
+    "score_v": [
+      17,
+      24
+    ],
+    "d3": [
+      21,
+      28
+    ],
+    "d1": [
+      27,
+      34
+    ],
+    "w3": [
+      25,
+      32
+    ],
+    "w1": [
+      31,
+      38
+    ],
+    "both": [
+      34,
+      38
+    ]
+  },
+  "probe": {
+    "index": 31,
+    "example": 0,
+    "before": 40,
+    "after": 31,
+    "rails": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      2
+    ]
+  }
+}

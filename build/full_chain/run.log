@@ -1,0 +1,18 @@
+VCD info: dumpfile full_train.vcd opened for output.
+START sample=1 cycle=1267 train=1
+START sample=2 cycle=1321 train=1
+DONE sample=1 cycle=1326 latency=59 scores=27,58
+START sample=3 cycle=1375 train=1
+DONE sample=2 cycle=1380 latency=59 scores=86,17
+START sample=4 cycle=1429 train=1
+DONE sample=3 cycle=1434 latency=59 scores=38,78
+START sample=5 cycle=1483 train=1
+DONE sample=4 cycle=1488 latency=59 scores=77,44
+START sample=6 cycle=1537 train=1
+DONE sample=5 cycle=1542 latency=59 scores=46,76
+START sample=7 cycle=1591 train=0
+DONE sample=6 cycle=1596 latency=59 scores=74,45
+DONE sample=7 cycle=1626 latency=35 scores=55,68
+START sample=8 cycle=1627 train=0
+DONE sample=8 cycle=1662 latency=35 scores=52,73
+PASS samples=54 train=44 snapshots=68148 overlap=200 fresh_digits=349680
