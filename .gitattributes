@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.vcd -text
+*.csv text eol=crlf
+*.hex -text
+*.log -text
